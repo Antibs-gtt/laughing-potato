@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SynthWise — 智能体驱动的电子乐器创成式设计助手</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><text y='56' font-size='56'>🎛️</text></svg>">
+</head>
+<body>
+    <!-- ==================== 导航栏 ==================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <span class="logo-icon">🎛️</span>
+                <span class="logo-text">SynthWise</span>
+            </a>
+            <div class="nav-links">
+                <a href="https://github.com" target="_blank" rel="noopener" class="nav-link">GitHub</a>
+                <a href="#" class="nav-link">文档</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== Hero 区域 ==================== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">说出你想要的<span class="highlight">音色</span></h1>
+            <p class="hero-subtitle">用自然语言描述，AI Agent 帮你生成可听、可调、可硬件实现的合成器音色</p>
+        </div>
+    </section>
+
+    <!-- ==================== 输入区域 ==================== -->
+    <section class="input-section">
+        <div class="input-container">
+            <div class="input-wrapper">
+                <textarea
+                    id="promptInput"
+                    class="prompt-input"
+                    placeholder="描述你想要的音色感觉，例如：温暖、颤动、带有空间感的电子钢琴音色"
+                    rows="3"
+                    maxlength="200"
+                    autofocus
+                ></textarea>
+                <div class="input-footer">
+                    <span class="char-count"><span id="charCount">0</span>/200</span>
+                    <span class="input-hint">Enter 提交 · 支持中文描述</span>
+                </div>
+            </div>
+            <button id="generateBtn" class="generate-btn" type="button">
+                <span class="btn-icon">🔮</span>
+                <span class="btn-text">生成音色</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ==================== 浮动关键词云 ==================== -->
+    <section class="keywords-cloud-section">
+        <p class="keywords-label">💡 点击或输入任意描述来生成音色：</p>
+        <div class="keywords-cloud" id="keywordsCloud"></div>
+    </section>
+
+    <!-- ==================== 状态进度区 ==================== -->
+    <section id="statusSection" class="status-section hidden">
+        <div class="status-container">
+            <div class="status-steps">
+                <div class="status-step" data-step="parse">
+                    <span class="step-icon">🔍</span>
+                    <span class="step-text">解析描述中…</span>
+                </div>
+                <div class="status-step" data-step="map">
+                    <span class="step-icon">🔄</span>
+                    <span class="step-text">映射参数中…</span>
+                </div>
+                <div class="status-step" data-step="synthesize">
+                    <span class="step-icon">🎵</span>
+                    <span class="step-text">合成音频中…</span>
+                </div>
+                <div class="status-step" data-step="complete">
+                    <span class="step-icon">✅</span>
+                    <span class="step-text">完成</span>
+                </div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 错误提示区 ==================== -->
+    <section id="errorSection" class="error-section hidden">
+        <div class="error-container">
+            <span class="error-icon">⚠️</span>
+            <span class="error-message" id="errorMessage"></span>
+            <button class="error-close" id="errorClose">✕</button>
+        </div>
+    </section>
+
+    <!-- ==================== 结果展示区 ==================== -->
+    <section id="resultSection" class="result-section hidden">
+        <div class="result-container">
+
+            <!-- 音频播放器 -->
+            <div class="result-card audio-card">
+                <h3 class="card-title">🎵 音频试听</h3>
+                <div id="audioPlayer" class="audio-player">
+                    <button id="playBtn" class="play-btn" disabled>
+                        <span class="play-icon">▶</span>
+                    </button>
+                    <div class="progress-container" id="progressContainer">
+                        <div class="progress-track">
+                            <div class="progress-current" id="progressCurrent"></div>
+                        </div>
+                        <div class="time-display">
+                            <span id="currentTime">00:00</span>
+                            <span id="totalTime">00:05</span>
+                        </div>
+                    </div>
+                    <a id="downloadAudioBtn" class="download-btn" download>
+                        <span>⬇</span>
+                    </a>
+                </div>
+                <div id="audioFallback" class="audio-fallback hidden">
+                    <p>您的浏览器不支持音频播放</p>
+                    <a id="downloadFallbackBtn" class="btn-secondary" download>📥 下载音频文件</a>
+                </div>
+            </div>
+
+            <!-- 参数面板 -->
+            <div class="result-card params-card">
+                <div class="card-header" id="paramsToggle">
+                    <h3 class="card-title">📊 合成器参数</h3>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body" id="paramsBody">
+                    <div class="param-group">
+                        <h4 class="param-group-title">🔹 滤波器 (VCF)</h4>
+                        <div class="param-row">
+                            <span class="param-label">类型</span>
+                            <span class="param-value" id="paramFilterType">—</span>
+                        </div>
+                        <div class="param-row">
+                            <span class="param-label">截止频率</span>
+                            <span class="param-value" id="paramCutoff">—</span>
+                        </div>
+                        <div class="param-row">
+                            <span class="param-label">共振</span>
+                            <span class="param-value" id="paramResonance">—</span>
+                        </div>
+                    </div>
+                    <div class="param-group">
+                        <h4 class="param-group-title">🔹 ADSR 包络 (VCA)</h4>
+                        <div class="param-row">
+                            <span class="param-label">Attack (起音)</span>
+                            <span class="param-value" id="paramAttack">—</span>
+                        </div>
+                        <div class="param-row">
+                            <span class="param-label">Decay (衰减)</span>
+                            <span class="param-value" id="paramDecay">—</span>
+                        </div>
+                        <div class="param-row">
+                            <span class="param-label">Sustain (保持)</span>
+                            <span class="param-value" id="paramSustain">—</span>
+                        </div>
+                        <div class="param-row">
+                            <span class="param-label">Release (释音)</span>
+                            <span class="param-value" id="paramRelease">—</span>
+                        </div>
+                    </div>
+                    <div class="param-group" id="lfoGroup">
+                        <h4 class="param-group-title">🔹 LFO 调制</h4>
+                        <div class="param-row">
+                            <span class="param-label">波形</span>
+                            <span class="param-value" id="paramLfoWaveform">—</span>
+                        </div>
+                        <div class="param-row">
+                            <span class="param-label">频率</span>
+                            <span class="param-value" id="paramLfoRate">—</span>
+                        </div>
+                        <div class="param-row">
+                            <span class="param-label">深度</span>
+                            <span class="param-value" id="paramLfoDepth">—</span>
+                        </div>
+                    </div>
+                    <div class="param-group" id="effectsGroup">
+                        <h4 class="param-group-title">🔹 效果器</h4>
+                        <div id="effectsList"></div>
+                    </div>
+                    <div class="param-actions">
+                        <button id="copyParamsBtn" class="btn-secondary">📋 复制参数</button>
+                        <button id="exportJsonBtn" class="btn-secondary">📥 导出 JSON</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 信号流展示 -->
+            <div class="result-card signal-card">
+                <h3 class="card-title">🔌 信号流</h3>
+                <div class="signal-flow" id="signalFlowDisplay">
+                    <span class="signal-node">VCO</span>
+                    <span class="signal-arrow">→</span>
+                    <span class="signal-node">VCF</span>
+                    <span class="signal-arrow">→</span>
+                    <span class="signal-node">VCA</span>
+                    <span class="signal-arrow">→</span>
+                    <span class="signal-node">OUT</span>
+                </div>
+            </div>
+
+            <!-- 参数解释 -->
+            <div class="result-card explanation-card" id="explanationCard">
+                <h3 class="card-title">💬 参数解释</h3>
+                <p class="explanation-text" id="explanationText"></p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 SynthWise — 基于 LangChain 构建</p>
+            <p class="footer-sub">你说出想要的音色，AI 帮你设计合成器</p>
+        </div>
+    </footer>
+
+    <!-- 离线提示 -->
+    <div id="offlineBanner" class="offline-banner hidden">
+        <span>⚠️ 网络连接已断开，请检查网络后重试</span>
+    </div>
+
+    <script src="js/player.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

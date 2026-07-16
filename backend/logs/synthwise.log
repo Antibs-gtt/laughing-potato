@@ -1,0 +1,498 @@
+{"time": "2026-07-16 17:20:50,196", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 17:23:32,307", "level": "INFO", "logger": "app.api.routes", "message": "[test-id-1234] 收到生成请求: prompt='warm piano'"}
+{"time": "2026-07-16 17:23:32,307", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[test-id-1234] 开始处理: warm piano"}
+{"time": "2026-07-16 17:23:32,314", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[test-id-1234] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:23:32,369", "level": "INFO", "logger": "app.api.routes", "message": "[test-id-1234] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 17:25:56,611", "level": "INFO", "logger": "app.api.routes", "message": "[d9d2ceea-a590-4788-877b-44c9d2207296] 收到生成请求: prompt='夏日海洋气息'"}
+{"time": "2026-07-16 17:25:56,612", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[d9d2ceea-a590-4788-877b-44c9d2207296] 开始处理: 夏日海洋气息"}
+{"time": "2026-07-16 17:25:56,612", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[d9d2ceea-a590-4788-877b-44c9d2207296] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:25:56,612", "level": "INFO", "logger": "app.api.routes", "message": "[d9d2ceea-a590-4788-877b-44c9d2207296] 生成完成，耗时 0.00s"}
+{"time": "2026-07-16 17:26:04,601", "level": "INFO", "logger": "app.api.routes", "message": "[0aa9b273-b99b-436b-8bc2-63ec2da65d36] 收到生成请求: prompt='温暖、颤动、带有空间感的电子钢琴音色'"}
+{"time": "2026-07-16 17:26:04,601", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[0aa9b273-b99b-436b-8bc2-63ec2da65d36] 开始处理: 温暖、颤动、带有空间感的电子钢琴音色"}
+{"time": "2026-07-16 17:26:04,601", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[0aa9b273-b99b-436b-8bc2-63ec2da65d36] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:26:04,672", "level": "INFO", "logger": "app.api.routes", "message": "[0aa9b273-b99b-436b-8bc2-63ec2da65d36] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 17:26:31,485", "level": "INFO", "logger": "app.api.routes", "message": "[027f7792-a65b-4bff-b297-ddd49e92eec6] 收到生成请求: prompt='空灵、平滑、有氛围感的电子音色'"}
+{"time": "2026-07-16 17:26:31,485", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[027f7792-a65b-4bff-b297-ddd49e92eec6] 开始处理: 空灵、平滑、有氛围感的电子音色"}
+{"time": "2026-07-16 17:26:31,485", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[027f7792-a65b-4bff-b297-ddd49e92eec6] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:26:31,538", "level": "INFO", "logger": "app.api.routes", "message": "[027f7792-a65b-4bff-b297-ddd49e92eec6] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:26:43,561", "level": "INFO", "logger": "app.api.routes", "message": "[fcdd354d-c663-43d7-a884-8d6f3a176df0] 收到生成请求: prompt='厚重、失真的低音贝斯音色'"}
+{"time": "2026-07-16 17:26:43,561", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[fcdd354d-c663-43d7-a884-8d6f3a176df0] 开始处理: 厚重、失真的低音贝斯音色"}
+{"time": "2026-07-16 17:26:43,562", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[fcdd354d-c663-43d7-a884-8d6f3a176df0] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:26:43,607", "level": "INFO", "logger": "app.api.routes", "message": "[fcdd354d-c663-43d7-a884-8d6f3a176df0] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:26:54,143", "level": "INFO", "logger": "app.api.routes", "message": "[9b46d8ab-1a41-4930-9467-b57e0c5716b5] 收到生成请求: prompt='温暖、颤动、带有空间感的电子钢琴音色'"}
+{"time": "2026-07-16 17:26:54,143", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[9b46d8ab-1a41-4930-9467-b57e0c5716b5] 开始处理: 温暖、颤动、带有空间感的电子钢琴音色"}
+{"time": "2026-07-16 17:26:54,143", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[9b46d8ab-1a41-4930-9467-b57e0c5716b5] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:26:54,227", "level": "INFO", "logger": "app.api.routes", "message": "[9b46d8ab-1a41-4930-9467-b57e0c5716b5] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 17:27:02,542", "level": "INFO", "logger": "app.api.routes", "message": "[6808b022-4671-4df3-bbb1-ec1397d524d9] 收到生成请求: prompt='明亮、金属感、有力量的电子合成器音色'"}
+{"time": "2026-07-16 17:27:02,542", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[6808b022-4671-4df3-bbb1-ec1397d524d9] 开始处理: 明亮、金属感、有力量的电子合成器音色"}
+{"time": "2026-07-16 17:27:02,543", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[6808b022-4671-4df3-bbb1-ec1397d524d9] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:27:02,622", "level": "INFO", "logger": "app.api.routes", "message": "[6808b022-4671-4df3-bbb1-ec1397d524d9] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 17:27:13,839", "level": "INFO", "logger": "app.api.routes", "message": "[c306dffe-270d-470b-b6a5-a5cb3e3318f2] 收到生成请求: prompt='厚重、失真的低音贝斯音色'"}
+{"time": "2026-07-16 17:27:13,839", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[c306dffe-270d-470b-b6a5-a5cb3e3318f2] 开始处理: 厚重、失真的低音贝斯音色"}
+{"time": "2026-07-16 17:27:13,840", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[c306dffe-270d-470b-b6a5-a5cb3e3318f2] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:27:13,897", "level": "INFO", "logger": "app.api.routes", "message": "[c306dffe-270d-470b-b6a5-a5cb3e3318f2] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 17:30:33,437", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 17:31:22,899", "level": "INFO", "logger": "app.api.routes", "message": "[test-final-1] 收到生成请求: prompt='warm piano with tremolo'"}
+{"time": "2026-07-16 17:31:22,899", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[test-final-1] 开始处理: warm piano with tremolo"}
+{"time": "2026-07-16 17:31:22,899", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[test-final-1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:31:22,943", "level": "INFO", "logger": "app.api.routes", "message": "[test-final-1] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 17:34:22,165", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 17:36:37,854", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 17:38:49,118", "level": "INFO", "logger": "app.api.routes", "message": "[test-zh-1] 收到生成请求: prompt='温暖、颤动、带有空间感的电子钢琴音色'"}
+{"time": "2026-07-16 17:38:49,118", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[test-zh-1] 开始处理: 温暖、颤动、带有空间感的电子钢琴音色"}
+{"time": "2026-07-16 17:38:49,119", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[test-zh-1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:38:49,202", "level": "INFO", "logger": "app.api.routes", "message": "[test-zh-1] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 17:39:15,906", "level": "INFO", "logger": "app.api.routes", "message": "[test-1] 收到生成请求: prompt='warm tremolo piano with space'"}
+{"time": "2026-07-16 17:39:15,906", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[test-1] 开始处理: warm tremolo piano with space"}
+{"time": "2026-07-16 17:39:15,906", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[test-1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:39:15,975", "level": "INFO", "logger": "app.api.routes", "message": "[test-1] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 17:39:18,036", "level": "INFO", "logger": "app.api.routes", "message": "[test-1] 收到生成请求: prompt='bright metallic distortion synth'"}
+{"time": "2026-07-16 17:39:18,036", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[test-1] 开始处理: bright metallic distortion synth"}
+{"time": "2026-07-16 17:39:18,036", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[test-1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:39:18,103", "level": "INFO", "logger": "app.api.routes", "message": "[test-1] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 17:39:20,155", "level": "INFO", "logger": "app.api.routes", "message": "[test-1] 收到生成请求: prompt='dark ambient ethereal pad'"}
+{"time": "2026-07-16 17:39:20,156", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[test-1] 开始处理: dark ambient ethereal pad"}
+{"time": "2026-07-16 17:39:20,157", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[test-1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:39:20,224", "level": "INFO", "logger": "app.api.routes", "message": "[test-1] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 17:40:45,524", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 17:42:19,138", "level": "INFO", "logger": "app.api.routes", "message": "[t1] 收到生成请求: prompt='warm tremolo piano'"}
+{"time": "2026-07-16 17:42:19,138", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t1] 开始处理: warm tremolo piano"}
+{"time": "2026-07-16 17:42:19,138", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:42:19,180", "level": "INFO", "logger": "app.api.routes", "message": "[t1] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 17:42:21,219", "level": "INFO", "logger": "app.api.routes", "message": "[t1] 收到生成请求: prompt='bright metallic distortion'"}
+{"time": "2026-07-16 17:42:21,219", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t1] 开始处理: bright metallic distortion"}
+{"time": "2026-07-16 17:42:21,219", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:42:21,261", "level": "INFO", "logger": "app.api.routes", "message": "[t1] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 17:42:23,298", "level": "INFO", "logger": "app.api.routes", "message": "[t1] 收到生成请求: prompt='dark ambient ethereal'"}
+{"time": "2026-07-16 17:42:23,298", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t1] 开始处理: dark ambient ethereal"}
+{"time": "2026-07-16 17:42:23,298", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:42:23,342", "level": "INFO", "logger": "app.api.routes", "message": "[t1] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 17:44:14,916", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 17:45:45,564", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='warm tremolo piano'"}
+{"time": "2026-07-16 17:45:45,564", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: warm tremolo piano"}
+{"time": "2026-07-16 17:45:45,570", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:45:45,621", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 17:45:47,671", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='bright metallic distortion'"}
+{"time": "2026-07-16 17:45:47,671", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: bright metallic distortion"}
+{"time": "2026-07-16 17:45:47,672", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:45:47,705", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.03s"}
+{"time": "2026-07-16 17:45:49,763", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='dark ambient ethereal'"}
+{"time": "2026-07-16 17:45:49,764", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: dark ambient ethereal"}
+{"time": "2026-07-16 17:45:49,764", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:45:49,811", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:47:33,191", "level": "INFO", "logger": "app.api.routes", "message": "[8c503e10-0a4b-43e1-91db-bde53f1673b2] 收到生成请求: prompt='温暖、颤动、带有空间感的电子钢琴音色'"}
+{"time": "2026-07-16 17:47:33,192", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[8c503e10-0a4b-43e1-91db-bde53f1673b2] 开始处理: 温暖、颤动、带有空间感的电子钢琴音色"}
+{"time": "2026-07-16 17:47:33,192", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[8c503e10-0a4b-43e1-91db-bde53f1673b2] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:47:33,301", "level": "INFO", "logger": "app.api.routes", "message": "[8c503e10-0a4b-43e1-91db-bde53f1673b2] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 17:47:42,117", "level": "INFO", "logger": "app.api.routes", "message": "[fbe68e91-2a0c-434d-a4c8-90e84cf3503e] 收到生成请求: prompt='明亮、金属感、有力量的电子合成器音色'"}
+{"time": "2026-07-16 17:47:42,117", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[fbe68e91-2a0c-434d-a4c8-90e84cf3503e] 开始处理: 明亮、金属感、有力量的电子合成器音色"}
+{"time": "2026-07-16 17:47:42,117", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[fbe68e91-2a0c-434d-a4c8-90e84cf3503e] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:47:42,199", "level": "INFO", "logger": "app.api.routes", "message": "[fbe68e91-2a0c-434d-a4c8-90e84cf3503e] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 17:47:52,399", "level": "INFO", "logger": "app.api.routes", "message": "[82c7d48a-560c-4634-8c46-3c28d339560b] 收到生成请求: prompt='厚重、失真的低音贝斯音色'"}
+{"time": "2026-07-16 17:47:52,399", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[82c7d48a-560c-4634-8c46-3c28d339560b] 开始处理: 厚重、失真的低音贝斯音色"}
+{"time": "2026-07-16 17:47:52,400", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[82c7d48a-560c-4634-8c46-3c28d339560b] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:47:52,506", "level": "INFO", "logger": "app.api.routes", "message": "[82c7d48a-560c-4634-8c46-3c28d339560b] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 17:48:01,833", "level": "INFO", "logger": "app.api.routes", "message": "[188731b7-bc18-484e-98b2-261060a1da2b] 收到生成请求: prompt='空灵、平滑、有氛围感的电子音色'"}
+{"time": "2026-07-16 17:48:01,833", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[188731b7-bc18-484e-98b2-261060a1da2b] 开始处理: 空灵、平滑、有氛围感的电子音色"}
+{"time": "2026-07-16 17:48:01,833", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[188731b7-bc18-484e-98b2-261060a1da2b] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:48:01,907", "level": "INFO", "logger": "app.api.routes", "message": "[188731b7-bc18-484e-98b2-261060a1da2b] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 17:48:13,141", "level": "INFO", "logger": "app.api.routes", "message": "[bc32e6b6-6cc3-4c2a-8ea1-4a5d66ae16c9] 收到生成请求: prompt='暗淡、模糊、带有颤音的电子钢琴'"}
+{"time": "2026-07-16 17:48:13,141", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[bc32e6b6-6cc3-4c2a-8ea1-4a5d66ae16c9] 开始处理: 暗淡、模糊、带有颤音的电子钢琴"}
+{"time": "2026-07-16 17:48:13,141", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[bc32e6b6-6cc3-4c2a-8ea1-4a5d66ae16c9] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:48:13,202", "level": "INFO", "logger": "app.api.routes", "message": "[bc32e6b6-6cc3-4c2a-8ea1-4a5d66ae16c9] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 17:49:02,184", "level": "INFO", "logger": "app.api.routes", "message": "[64cde55c-fd19-4b92-a955-5a8e6f10cff1] 收到生成请求: prompt='明亮、金属感、有力量的电子合成器音色'"}
+{"time": "2026-07-16 17:49:02,184", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[64cde55c-fd19-4b92-a955-5a8e6f10cff1] 开始处理: 明亮、金属感、有力量的电子合成器音色"}
+{"time": "2026-07-16 17:49:02,184", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[64cde55c-fd19-4b92-a955-5a8e6f10cff1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:49:02,225", "level": "INFO", "logger": "app.api.routes", "message": "[64cde55c-fd19-4b92-a955-5a8e6f10cff1] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 17:49:06,794", "level": "INFO", "logger": "app.api.routes", "message": "[0202126a-7bf8-42bc-b35a-1fdeb73ee9d0] 收到生成请求: prompt='厚重、失真的低音贝斯音色'"}
+{"time": "2026-07-16 17:49:06,796", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[0202126a-7bf8-42bc-b35a-1fdeb73ee9d0] 开始处理: 厚重、失真的低音贝斯音色"}
+{"time": "2026-07-16 17:49:06,796", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[0202126a-7bf8-42bc-b35a-1fdeb73ee9d0] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:49:06,878", "level": "INFO", "logger": "app.api.routes", "message": "[0202126a-7bf8-42bc-b35a-1fdeb73ee9d0] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 17:49:13,990", "level": "INFO", "logger": "app.api.routes", "message": "[454512cb-a74d-48fe-972c-86aee24966f6] 收到生成请求: prompt='空灵、平滑、有氛围感的电子音色'"}
+{"time": "2026-07-16 17:49:13,990", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[454512cb-a74d-48fe-972c-86aee24966f6] 开始处理: 空灵、平滑、有氛围感的电子音色"}
+{"time": "2026-07-16 17:49:13,991", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[454512cb-a74d-48fe-972c-86aee24966f6] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:49:14,084", "level": "INFO", "logger": "app.api.routes", "message": "[454512cb-a74d-48fe-972c-86aee24966f6] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 17:53:25,410", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 17:53:59,124", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='梦幻'"}
+{"time": "2026-07-16 17:53:59,124", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: 梦幻"}
+{"time": "2026-07-16 17:53:59,124", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:53:59,125", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.00s"}
+{"time": "2026-07-16 17:54:30,916", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='梦幻'"}
+{"time": "2026-07-16 17:54:30,916", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: 梦幻"}
+{"time": "2026-07-16 17:54:30,917", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:54:30,917", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.00s"}
+{"time": "2026-07-16 17:54:59,857", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='dreamy'"}
+{"time": "2026-07-16 17:54:59,857", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: dreamy"}
+{"time": "2026-07-16 17:54:59,857", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:54:59,857", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.00s"}
+{"time": "2026-07-16 17:55:01,881", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='retro'"}
+{"time": "2026-07-16 17:55:01,881", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: retro"}
+{"time": "2026-07-16 17:55:01,881", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:55:01,881", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.00s"}
+{"time": "2026-07-16 17:55:03,931", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='sad'"}
+{"time": "2026-07-16 17:55:03,932", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: sad"}
+{"time": "2026-07-16 17:55:03,932", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:55:03,932", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.00s"}
+{"time": "2026-07-16 17:55:05,972", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='night'"}
+{"time": "2026-07-16 17:55:05,972", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: night"}
+{"time": "2026-07-16 17:55:05,973", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:55:05,973", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.00s"}
+{"time": "2026-07-16 17:55:08,014", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='space'"}
+{"time": "2026-07-16 17:55:08,015", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: space"}
+{"time": "2026-07-16 17:55:08,015", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:55:08,070", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 17:55:10,168", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='warm dreamy'"}
+{"time": "2026-07-16 17:55:10,168", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: warm dreamy"}
+{"time": "2026-07-16 17:55:10,168", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:55:10,216", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:55:12,330", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='rock'"}
+{"time": "2026-07-16 17:55:12,330", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: rock"}
+{"time": "2026-07-16 17:55:12,331", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:55:12,331", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.00s"}
+{"time": "2026-07-16 17:55:14,369", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='forest'"}
+{"time": "2026-07-16 17:55:14,369", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: forest"}
+{"time": "2026-07-16 17:55:14,369", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:55:14,369", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.00s"}
+{"time": "2026-07-16 17:56:06,914", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 17:57:14,069", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='dreamy'"}
+{"time": "2026-07-16 17:57:14,069", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: dreamy"}
+{"time": "2026-07-16 17:57:14,075", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:14,151", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 17:57:16,241", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='retro'"}
+{"time": "2026-07-16 17:57:16,242", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: retro"}
+{"time": "2026-07-16 17:57:16,243", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:16,292", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:57:18,424", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='sad'"}
+{"time": "2026-07-16 17:57:18,424", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: sad"}
+{"time": "2026-07-16 17:57:18,425", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:18,469", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 17:57:20,589", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='night'"}
+{"time": "2026-07-16 17:57:20,589", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: night"}
+{"time": "2026-07-16 17:57:20,589", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:20,639", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:57:22,739", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='warm dreamy'"}
+{"time": "2026-07-16 17:57:22,739", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: warm dreamy"}
+{"time": "2026-07-16 17:57:22,740", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:22,814", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 17:57:24,900", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='rock'"}
+{"time": "2026-07-16 17:57:24,900", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: rock"}
+{"time": "2026-07-16 17:57:24,901", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:24,951", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:57:27,066", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='forest'"}
+{"time": "2026-07-16 17:57:27,066", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: forest"}
+{"time": "2026-07-16 17:57:27,067", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:27,117", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:57:29,202", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='lonely'"}
+{"time": "2026-07-16 17:57:29,202", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: lonely"}
+{"time": "2026-07-16 17:57:29,202", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:29,250", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:57:31,381", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='romantic'"}
+{"time": "2026-07-16 17:57:31,382", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: romantic"}
+{"time": "2026-07-16 17:57:31,382", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:31,426", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:57:33,510", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='ocean'"}
+{"time": "2026-07-16 17:57:33,512", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: ocean"}
+{"time": "2026-07-16 17:57:33,512", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:33,559", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 17:57:35,658", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='calm'"}
+{"time": "2026-07-16 17:57:35,658", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: calm"}
+{"time": "2026-07-16 17:57:35,658", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 17:57:35,706", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 18:01:55,234", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 18:02:20,795", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='dreamy'"}
+{"time": "2026-07-16 18:02:20,796", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: dreamy"}
+{"time": "2026-07-16 18:02:20,801", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:20,873", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 18:02:22,967", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='retro'"}
+{"time": "2026-07-16 18:02:22,967", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: retro"}
+{"time": "2026-07-16 18:02:22,967", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:23,017", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 18:02:25,090", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='sad'"}
+{"time": "2026-07-16 18:02:25,090", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: sad"}
+{"time": "2026-07-16 18:02:25,091", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:25,124", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.03s"}
+{"time": "2026-07-16 18:02:27,227", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='night'"}
+{"time": "2026-07-16 18:02:27,227", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: night"}
+{"time": "2026-07-16 18:02:27,227", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:27,266", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 18:02:29,371", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='rock'"}
+{"time": "2026-07-16 18:02:29,371", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: rock"}
+{"time": "2026-07-16 18:02:29,372", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:29,430", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 18:02:31,528", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='forest'"}
+{"time": "2026-07-16 18:02:31,528", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: forest"}
+{"time": "2026-07-16 18:02:31,528", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:31,587", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 18:02:33,691", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='lonely'"}
+{"time": "2026-07-16 18:02:33,691", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: lonely"}
+{"time": "2026-07-16 18:02:33,692", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:33,734", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 18:02:35,841", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='romantic'"}
+{"time": "2026-07-16 18:02:35,842", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: romantic"}
+{"time": "2026-07-16 18:02:35,842", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:35,910", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 18:02:38,004", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='ocean'"}
+{"time": "2026-07-16 18:02:38,004", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: ocean"}
+{"time": "2026-07-16 18:02:38,004", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:38,057", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 18:02:40,173", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='calm'"}
+{"time": "2026-07-16 18:02:40,173", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: calm"}
+{"time": "2026-07-16 18:02:40,174", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:40,218", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 18:02:42,309", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='angry'"}
+{"time": "2026-07-16 18:02:42,309", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: angry"}
+{"time": "2026-07-16 18:02:42,310", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:42,368", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 18:02:44,461", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='happy'"}
+{"time": "2026-07-16 18:02:44,461", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: happy"}
+{"time": "2026-07-16 18:02:44,461", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:44,506", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 18:02:46,597", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='creepy'"}
+{"time": "2026-07-16 18:02:46,597", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: creepy"}
+{"time": "2026-07-16 18:02:46,597", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:46,644", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 18:02:48,759", "level": "INFO", "logger": "app.api.routes", "message": "[t] 收到生成请求: prompt='space'"}
+{"time": "2026-07-16 18:02:48,760", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[t] 开始处理: space"}
+{"time": "2026-07-16 18:02:48,760", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[t] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:02:48,815", "level": "INFO", "logger": "app.api.routes", "message": "[t] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 18:04:17,024", "level": "INFO", "logger": "app.api.routes", "message": "[d00c6f20-40f7-427c-8ca9-1db990c54cb4] 收到生成请求: prompt='夏日海洋黄昏民谣'"}
+{"time": "2026-07-16 18:04:17,024", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[d00c6f20-40f7-427c-8ca9-1db990c54cb4] 开始处理: 夏日海洋黄昏民谣"}
+{"time": "2026-07-16 18:04:17,024", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[d00c6f20-40f7-427c-8ca9-1db990c54cb4] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:04:17,148", "level": "INFO", "logger": "app.api.routes", "message": "[d00c6f20-40f7-427c-8ca9-1db990c54cb4] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:04:44,397", "level": "INFO", "logger": "app.api.routes", "message": "[d80f0016-724d-43a3-bb1a-827b3b239f09] 收到生成请求: prompt='夏日海洋黄昏民谣'"}
+{"time": "2026-07-16 18:04:44,397", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[d80f0016-724d-43a3-bb1a-827b3b239f09] 开始处理: 夏日海洋黄昏民谣"}
+{"time": "2026-07-16 18:04:44,402", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[d80f0016-724d-43a3-bb1a-827b3b239f09] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:04:44,522", "level": "INFO", "logger": "app.api.routes", "message": "[d80f0016-724d-43a3-bb1a-827b3b239f09] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:04:52,462", "level": "INFO", "logger": "app.api.routes", "message": "[bb87e827-099a-4788-b857-bee1d1be12a2] 收到生成请求: prompt='明亮、金属感、有力量的电子合成器音色'"}
+{"time": "2026-07-16 18:04:52,462", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[bb87e827-099a-4788-b857-bee1d1be12a2] 开始处理: 明亮、金属感、有力量的电子合成器音色"}
+{"time": "2026-07-16 18:04:52,462", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[bb87e827-099a-4788-b857-bee1d1be12a2] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:04:52,522", "level": "INFO", "logger": "app.api.routes", "message": "[bb87e827-099a-4788-b857-bee1d1be12a2] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 18:05:04,588", "level": "INFO", "logger": "app.api.routes", "message": "[0e78d9fa-ec19-429c-9126-20b6e54b66b2] 收到生成请求: prompt='空灵、平滑、有氛围感的电子音色'"}
+{"time": "2026-07-16 18:05:04,588", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[0e78d9fa-ec19-429c-9126-20b6e54b66b2] 开始处理: 空灵、平滑、有氛围感的电子音色"}
+{"time": "2026-07-16 18:05:04,588", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[0e78d9fa-ec19-429c-9126-20b6e54b66b2] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:05:04,699", "level": "INFO", "logger": "app.api.routes", "message": "[0e78d9fa-ec19-429c-9126-20b6e54b66b2] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 18:05:33,260", "level": "INFO", "logger": "app.api.routes", "message": "[07a7b3c9-bbe8-43cd-9f32-d4cc3b18cc43] 收到生成请求: prompt='夏日民谣'"}
+{"time": "2026-07-16 18:05:33,260", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[07a7b3c9-bbe8-43cd-9f32-d4cc3b18cc43] 开始处理: 夏日民谣"}
+{"time": "2026-07-16 18:05:33,260", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[07a7b3c9-bbe8-43cd-9f32-d4cc3b18cc43] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:05:33,348", "level": "INFO", "logger": "app.api.routes", "message": "[07a7b3c9-bbe8-43cd-9f32-d4cc3b18cc43] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:07:16,884", "level": "INFO", "logger": "app.api.routes", "message": "[424c10c0-6e85-4a06-bfe4-f7e89f5a0e57] 收到生成请求: prompt='空灵、平滑、有氛围感的电子音色'"}
+{"time": "2026-07-16 18:07:16,884", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[424c10c0-6e85-4a06-bfe4-f7e89f5a0e57] 开始处理: 空灵、平滑、有氛围感的电子音色"}
+{"time": "2026-07-16 18:07:16,884", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[424c10c0-6e85-4a06-bfe4-f7e89f5a0e57] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:07:17,001", "level": "INFO", "logger": "app.api.routes", "message": "[424c10c0-6e85-4a06-bfe4-f7e89f5a0e57] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:07:22,191", "level": "INFO", "logger": "app.api.routes", "message": "[7980091c-e487-4c61-9333-b7052e9cbbf1] 收到生成请求: prompt='暗淡、模糊、带有颤音的电子钢琴'"}
+{"time": "2026-07-16 18:07:22,191", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[7980091c-e487-4c61-9333-b7052e9cbbf1] 开始处理: 暗淡、模糊、带有颤音的电子钢琴"}
+{"time": "2026-07-16 18:07:22,191", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[7980091c-e487-4c61-9333-b7052e9cbbf1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:07:22,296", "level": "INFO", "logger": "app.api.routes", "message": "[7980091c-e487-4c61-9333-b7052e9cbbf1] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 18:07:29,252", "level": "INFO", "logger": "app.api.routes", "message": "[597d5547-90da-488d-95cd-73091f2d3cd2] 收到生成请求: prompt='温暖、颤动、带有空间感的电子钢琴音色'"}
+{"time": "2026-07-16 18:07:29,252", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[597d5547-90da-488d-95cd-73091f2d3cd2] 开始处理: 温暖、颤动、带有空间感的电子钢琴音色"}
+{"time": "2026-07-16 18:07:29,253", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[597d5547-90da-488d-95cd-73091f2d3cd2] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:07:29,365", "level": "INFO", "logger": "app.api.routes", "message": "[597d5547-90da-488d-95cd-73091f2d3cd2] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 18:15:33,794", "level": "INFO", "logger": "__main__", "message": "Starting SynthWise on 0.0.0.0:8000"}
+{"time": "2026-07-16 18:16:31,919", "level": "INFO", "logger": "app.api.routes", "message": "[2ca9e33b-893f-4c9f-9ff1-e2611e36bca4] 收到生成请求: prompt='复古、冬日'"}
+{"time": "2026-07-16 18:16:31,920", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[2ca9e33b-893f-4c9f-9ff1-e2611e36bca4] 开始处理: 复古、冬日"}
+{"time": "2026-07-16 18:16:31,932", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[2ca9e33b-893f-4c9f-9ff1-e2611e36bca4] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:16:32,035", "level": "INFO", "logger": "app.api.routes", "message": "[2ca9e33b-893f-4c9f-9ff1-e2611e36bca4] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:16:54,501", "level": "INFO", "logger": "app.api.routes", "message": "[066e619b-630a-4ce3-be2f-c461afe49856] 收到生成请求: prompt='夜晚、城市、柔和'"}
+{"time": "2026-07-16 18:16:54,502", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[066e619b-630a-4ce3-be2f-c461afe49856] 开始处理: 夜晚、城市、柔和"}
+{"time": "2026-07-16 18:16:54,502", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[066e619b-630a-4ce3-be2f-c461afe49856] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:16:54,574", "level": "INFO", "logger": "app.api.routes", "message": "[066e619b-630a-4ce3-be2f-c461afe49856] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 18:17:11,097", "level": "INFO", "logger": "app.api.routes", "message": "[91552b9b-967c-4df3-93a9-f10507e7cd3c] 收到生成请求: prompt='伤感、森林、诡异'"}
+{"time": "2026-07-16 18:17:11,098", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[91552b9b-967c-4df3-93a9-f10507e7cd3c] 开始处理: 伤感、森林、诡异"}
+{"time": "2026-07-16 18:17:11,098", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[91552b9b-967c-4df3-93a9-f10507e7cd3c] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:17:11,202", "level": "INFO", "logger": "app.api.routes", "message": "[91552b9b-967c-4df3-93a9-f10507e7cd3c] 生成完成，耗时 0.10s"}
+{"time": "2026-07-16 18:17:28,160", "level": "INFO", "logger": "app.api.routes", "message": "[6226e0cf-1b57-4b78-9391-2137e1344a3e] 收到生成请求: prompt='森林'"}
+{"time": "2026-07-16 18:17:28,160", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[6226e0cf-1b57-4b78-9391-2137e1344a3e] 开始处理: 森林"}
+{"time": "2026-07-16 18:17:28,160", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[6226e0cf-1b57-4b78-9391-2137e1344a3e] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:17:28,241", "level": "INFO", "logger": "app.api.routes", "message": "[6226e0cf-1b57-4b78-9391-2137e1344a3e] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 18:17:38,795", "level": "INFO", "logger": "app.api.routes", "message": "[2bb27544-9267-4cdd-ba0a-8768277eb8ac] 收到生成请求: prompt='清晨、山、舒服'"}
+{"time": "2026-07-16 18:17:38,795", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[2bb27544-9267-4cdd-ba0a-8768277eb8ac] 开始处理: 清晨、山、舒服"}
+{"time": "2026-07-16 18:17:38,795", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[2bb27544-9267-4cdd-ba0a-8768277eb8ac] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:17:38,901", "level": "INFO", "logger": "app.api.routes", "message": "[2bb27544-9267-4cdd-ba0a-8768277eb8ac] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 18:17:49,804", "level": "INFO", "logger": "app.api.routes", "message": "[d6a8718e-425e-4ad9-8ece-e602c3cb2d60] 收到生成请求: prompt='甜美'"}
+{"time": "2026-07-16 18:17:49,804", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[d6a8718e-425e-4ad9-8ece-e602c3cb2d60] 开始处理: 甜美"}
+{"time": "2026-07-16 18:17:49,804", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[d6a8718e-425e-4ad9-8ece-e602c3cb2d60] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:17:49,896", "level": "INFO", "logger": "app.api.routes", "message": "[d6a8718e-425e-4ad9-8ece-e602c3cb2d60] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:18:03,139", "level": "INFO", "logger": "app.api.routes", "message": "[d1cbb2fe-1ee4-4eae-ab5d-cbda3122c39c] 收到生成请求: prompt='甜美、流行、人声'"}
+{"time": "2026-07-16 18:18:03,139", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[d1cbb2fe-1ee4-4eae-ab5d-cbda3122c39c] 开始处理: 甜美、流行、人声"}
+{"time": "2026-07-16 18:18:03,140", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[d1cbb2fe-1ee4-4eae-ab5d-cbda3122c39c] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:18:03,231", "level": "INFO", "logger": "app.api.routes", "message": "[d1cbb2fe-1ee4-4eae-ab5d-cbda3122c39c] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:18:15,645", "level": "INFO", "logger": "app.api.routes", "message": "[4afae38b-681e-4bab-aa76-0d5b2ab12d9c] 收到生成请求: prompt='人声'"}
+{"time": "2026-07-16 18:18:15,645", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[4afae38b-681e-4bab-aa76-0d5b2ab12d9c] 开始处理: 人声"}
+{"time": "2026-07-16 18:18:15,645", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[4afae38b-681e-4bab-aa76-0d5b2ab12d9c] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:18:15,757", "level": "INFO", "logger": "app.api.routes", "message": "[4afae38b-681e-4bab-aa76-0d5b2ab12d9c] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 18:18:26,779", "level": "INFO", "logger": "app.api.routes", "message": "[4c424ed5-df2e-4ff3-8f76-8c03db200b65] 收到生成请求: prompt='粗粝'"}
+{"time": "2026-07-16 18:18:26,779", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[4c424ed5-df2e-4ff3-8f76-8c03db200b65] 开始处理: 粗粝"}
+{"time": "2026-07-16 18:18:26,780", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[4c424ed5-df2e-4ff3-8f76-8c03db200b65] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:18:26,832", "level": "INFO", "logger": "app.api.routes", "message": "[4c424ed5-df2e-4ff3-8f76-8c03db200b65] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 18:18:33,651", "level": "INFO", "logger": "app.api.routes", "message": "[13c4feb7-ca34-40dc-ad78-e559ee18badb] 收到生成请求: prompt='粗粝、摇滚'"}
+{"time": "2026-07-16 18:18:33,651", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[13c4feb7-ca34-40dc-ad78-e559ee18badb] 开始处理: 粗粝、摇滚"}
+{"time": "2026-07-16 18:18:33,651", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[13c4feb7-ca34-40dc-ad78-e559ee18badb] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:18:33,751", "level": "INFO", "logger": "app.api.routes", "message": "[13c4feb7-ca34-40dc-ad78-e559ee18badb] 生成完成，耗时 0.10s"}
+{"time": "2026-07-16 18:18:50,793", "level": "INFO", "logger": "app.api.routes", "message": "[19d70dec-5cc1-4ca3-bf1c-b6590cf217c8] 收到生成请求: prompt='摇滚、空间感、金属感'"}
+{"time": "2026-07-16 18:18:50,794", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[19d70dec-5cc1-4ca3-bf1c-b6590cf217c8] 开始处理: 摇滚、空间感、金属感"}
+{"time": "2026-07-16 18:18:50,794", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[19d70dec-5cc1-4ca3-bf1c-b6590cf217c8] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:18:50,884", "level": "INFO", "logger": "app.api.routes", "message": "[19d70dec-5cc1-4ca3-bf1c-b6590cf217c8] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:19:13,104", "level": "INFO", "logger": "app.api.routes", "message": "[fef5575b-bd0c-4724-abfc-471ce7677344] 收到生成请求: prompt='太空'"}
+{"time": "2026-07-16 18:19:13,104", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[fef5575b-bd0c-4724-abfc-471ce7677344] 开始处理: 太空"}
+{"time": "2026-07-16 18:19:13,104", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[fef5575b-bd0c-4724-abfc-471ce7677344] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:19:13,185", "level": "INFO", "logger": "app.api.routes", "message": "[fef5575b-bd0c-4724-abfc-471ce7677344] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 18:19:24,760", "level": "INFO", "logger": "app.api.routes", "message": "[3824895b-0c1a-41f4-ac85-ba90a95b4c15] 收到生成请求: prompt='太空、铃铛'"}
+{"time": "2026-07-16 18:19:24,760", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[3824895b-0c1a-41f4-ac85-ba90a95b4c15] 开始处理: 太空、铃铛"}
+{"time": "2026-07-16 18:19:24,760", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[3824895b-0c1a-41f4-ac85-ba90a95b4c15] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:19:24,839", "level": "INFO", "logger": "app.api.routes", "message": "[3824895b-0c1a-41f4-ac85-ba90a95b4c15] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 18:21:19,386", "level": "INFO", "logger": "app.api.routes", "message": "[1b9f31d2-3bca-4f92-b9a1-4f2e7c2ec7b8] 收到生成请求: prompt='太空、铃铛、雨、夏日、放松'"}
+{"time": "2026-07-16 18:21:19,386", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[1b9f31d2-3bca-4f92-b9a1-4f2e7c2ec7b8] 开始处理: 太空、铃铛、雨、夏日、放松"}
+{"time": "2026-07-16 18:21:19,386", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[1b9f31d2-3bca-4f92-b9a1-4f2e7c2ec7b8] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:21:19,479", "level": "INFO", "logger": "app.api.routes", "message": "[1b9f31d2-3bca-4f92-b9a1-4f2e7c2ec7b8] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:21:24,354", "level": "INFO", "logger": "app.api.routes", "message": "[0c547c51-8cf6-422c-bc65-b5155d9336d7] 收到生成请求: prompt='雨、夏日、放松'"}
+{"time": "2026-07-16 18:21:24,354", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[0c547c51-8cf6-422c-bc65-b5155d9336d7] 开始处理: 雨、夏日、放松"}
+{"time": "2026-07-16 18:21:24,356", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[0c547c51-8cf6-422c-bc65-b5155d9336d7] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:21:24,455", "level": "INFO", "logger": "app.api.routes", "message": "[0c547c51-8cf6-422c-bc65-b5155d9336d7] 生成完成，耗时 0.10s"}
+{"time": "2026-07-16 18:21:27,746", "level": "INFO", "logger": "app.api.routes", "message": "[367f8dfb-a2af-4037-b10d-f1e28d0cba1c] 收到生成请求: prompt='雨、夏日、放松'"}
+{"time": "2026-07-16 18:21:27,746", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[367f8dfb-a2af-4037-b10d-f1e28d0cba1c] 开始处理: 雨、夏日、放松"}
+{"time": "2026-07-16 18:21:27,746", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[367f8dfb-a2af-4037-b10d-f1e28d0cba1c] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:21:27,841", "level": "INFO", "logger": "app.api.routes", "message": "[367f8dfb-a2af-4037-b10d-f1e28d0cba1c] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:21:56,114", "level": "INFO", "logger": "app.api.routes", "message": "[11f120b0-7f05-4efa-a124-66b770e5ebe9] 收到生成请求: prompt='水、玻璃、清脆'"}
+{"time": "2026-07-16 18:21:56,114", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[11f120b0-7f05-4efa-a124-66b770e5ebe9] 开始处理: 水、玻璃、清脆"}
+{"time": "2026-07-16 18:21:56,114", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[11f120b0-7f05-4efa-a124-66b770e5ebe9] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:21:56,200", "level": "INFO", "logger": "app.api.routes", "message": "[11f120b0-7f05-4efa-a124-66b770e5ebe9] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:22:02,642", "level": "INFO", "logger": "app.api.routes", "message": "[fc15972c-37dc-43fe-9666-6af7ec98a6f2] 收到生成请求: prompt='玻璃、清脆'"}
+{"time": "2026-07-16 18:22:02,642", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[fc15972c-37dc-43fe-9666-6af7ec98a6f2] 开始处理: 玻璃、清脆"}
+{"time": "2026-07-16 18:22:02,643", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[fc15972c-37dc-43fe-9666-6af7ec98a6f2] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:22:02,697", "level": "INFO", "logger": "app.api.routes", "message": "[fc15972c-37dc-43fe-9666-6af7ec98a6f2] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 18:22:08,474", "level": "INFO", "logger": "app.api.routes", "message": "[bb948e7a-2844-4bbd-9984-e3d97e5738eb] 收到生成请求: prompt='玻璃'"}
+{"time": "2026-07-16 18:22:08,474", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[bb948e7a-2844-4bbd-9984-e3d97e5738eb] 开始处理: 玻璃"}
+{"time": "2026-07-16 18:22:08,475", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[bb948e7a-2844-4bbd-9984-e3d97e5738eb] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:22:08,529", "level": "INFO", "logger": "app.api.routes", "message": "[bb948e7a-2844-4bbd-9984-e3d97e5738eb] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 18:22:15,188", "level": "INFO", "logger": "app.api.routes", "message": "[ad4826d6-8284-4736-be45-a03873ec8466] 收到生成请求: prompt='钟声'"}
+{"time": "2026-07-16 18:22:15,188", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[ad4826d6-8284-4736-be45-a03873ec8466] 开始处理: 钟声"}
+{"time": "2026-07-16 18:22:15,189", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[ad4826d6-8284-4736-be45-a03873ec8466] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:22:15,240", "level": "INFO", "logger": "app.api.routes", "message": "[ad4826d6-8284-4736-be45-a03873ec8466] 生成完成，耗时 0.05s"}
+{"time": "2026-07-16 18:22:27,204", "level": "INFO", "logger": "app.api.routes", "message": "[efdead93-6e57-407b-9253-5d650149a9d9] 收到生成请求: prompt='钟声、雾'"}
+{"time": "2026-07-16 18:22:27,204", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[efdead93-6e57-407b-9253-5d650149a9d9] 开始处理: 钟声、雾"}
+{"time": "2026-07-16 18:22:27,205", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[efdead93-6e57-407b-9253-5d650149a9d9] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:22:27,267", "level": "INFO", "logger": "app.api.routes", "message": "[efdead93-6e57-407b-9253-5d650149a9d9] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 18:22:43,120", "level": "INFO", "logger": "app.api.routes", "message": "[79d30bfa-5c34-4f04-93a3-4188fac38057] 收到生成请求: prompt='钟声、清晨'"}
+{"time": "2026-07-16 18:22:43,120", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[79d30bfa-5c34-4f04-93a3-4188fac38057] 开始处理: 钟声、清晨"}
+{"time": "2026-07-16 18:22:43,120", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[79d30bfa-5c34-4f04-93a3-4188fac38057] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:22:43,180", "level": "INFO", "logger": "app.api.routes", "message": "[79d30bfa-5c34-4f04-93a3-4188fac38057] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 18:23:03,146", "level": "INFO", "logger": "app.api.routes", "message": "[7ac39e07-7e08-4617-a8fa-9a984250726f] 收到生成请求: prompt='钟声、太空'"}
+{"time": "2026-07-16 18:23:03,146", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[7ac39e07-7e08-4617-a8fa-9a984250726f] 开始处理: 钟声、太空"}
+{"time": "2026-07-16 18:23:03,146", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[7ac39e07-7e08-4617-a8fa-9a984250726f] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:23:03,233", "level": "INFO", "logger": "app.api.routes", "message": "[7ac39e07-7e08-4617-a8fa-9a984250726f] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:23:22,985", "level": "INFO", "logger": "app.api.routes", "message": "[56713f6d-0d19-4bfd-97c6-ebecb36c1b61] 收到生成请求: prompt='流行、人声'"}
+{"time": "2026-07-16 18:23:22,985", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[56713f6d-0d19-4bfd-97c6-ebecb36c1b61] 开始处理: 流行、人声"}
+{"time": "2026-07-16 18:23:22,985", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[56713f6d-0d19-4bfd-97c6-ebecb36c1b61] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:23:23,082", "level": "INFO", "logger": "app.api.routes", "message": "[56713f6d-0d19-4bfd-97c6-ebecb36c1b61] 生成完成，耗时 0.10s"}
+{"time": "2026-07-16 18:23:34,745", "level": "INFO", "logger": "app.api.routes", "message": "[30a6c6db-bafa-47c3-8f20-e4da5bbdca59] 收到生成请求: prompt='人声、电子'"}
+{"time": "2026-07-16 18:23:34,745", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[30a6c6db-bafa-47c3-8f20-e4da5bbdca59] 开始处理: 人声、电子"}
+{"time": "2026-07-16 18:23:34,745", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[30a6c6db-bafa-47c3-8f20-e4da5bbdca59] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:23:34,834", "level": "INFO", "logger": "app.api.routes", "message": "[30a6c6db-bafa-47c3-8f20-e4da5bbdca59] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:23:50,157", "level": "INFO", "logger": "app.api.routes", "message": "[fb38f3c4-6878-4618-837c-b37a624a3ab9] 收到生成请求: prompt='人声、尖锐'"}
+{"time": "2026-07-16 18:23:50,157", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[fb38f3c4-6878-4618-837c-b37a624a3ab9] 开始处理: 人声、尖锐"}
+{"time": "2026-07-16 18:23:50,157", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[fb38f3c4-6878-4618-837c-b37a624a3ab9] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:23:50,258", "level": "INFO", "logger": "app.api.routes", "message": "[fb38f3c4-6878-4618-837c-b37a624a3ab9] 生成完成，耗时 0.10s"}
+{"time": "2026-07-16 18:23:58,323", "level": "INFO", "logger": "app.api.routes", "message": "[026e1cf1-c7c9-4a6c-9d3d-1a0bd6b3d9fd] 收到生成请求: prompt='人声、梦幻'"}
+{"time": "2026-07-16 18:23:58,323", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[026e1cf1-c7c9-4a6c-9d3d-1a0bd6b3d9fd] 开始处理: 人声、梦幻"}
+{"time": "2026-07-16 18:23:58,323", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[026e1cf1-c7c9-4a6c-9d3d-1a0bd6b3d9fd] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:23:58,405", "level": "INFO", "logger": "app.api.routes", "message": "[026e1cf1-c7c9-4a6c-9d3d-1a0bd6b3d9fd] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 18:24:11,523", "level": "INFO", "logger": "app.api.routes", "message": "[47f33318-d463-431e-8b84-1c9332f12d9d] 收到生成请求: prompt='空灵、人声'"}
+{"time": "2026-07-16 18:24:11,523", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[47f33318-d463-431e-8b84-1c9332f12d9d] 开始处理: 空灵、人声"}
+{"time": "2026-07-16 18:24:11,523", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[47f33318-d463-431e-8b84-1c9332f12d9d] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:24:11,643", "level": "INFO", "logger": "app.api.routes", "message": "[47f33318-d463-431e-8b84-1c9332f12d9d] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:24:45,403", "level": "INFO", "logger": "app.api.routes", "message": "[a870f97d-bb03-4b0a-a534-a14a516eb7a6] 收到生成请求: prompt='快、春天'"}
+{"time": "2026-07-16 18:24:45,404", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[a870f97d-bb03-4b0a-a534-a14a516eb7a6] 开始处理: 快、春天"}
+{"time": "2026-07-16 18:24:45,404", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[a870f97d-bb03-4b0a-a534-a14a516eb7a6] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:24:45,468", "level": "INFO", "logger": "app.api.routes", "message": "[a870f97d-bb03-4b0a-a534-a14a516eb7a6] 生成完成，耗时 0.06s"}
+{"time": "2026-07-16 18:25:01,171", "level": "INFO", "logger": "app.api.routes", "message": "[61552ba0-3ff5-4832-a9a6-2ae24a7aadd0] 收到生成请求: prompt='春天'"}
+{"time": "2026-07-16 18:25:01,171", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[61552ba0-3ff5-4832-a9a6-2ae24a7aadd0] 开始处理: 春天"}
+{"time": "2026-07-16 18:25:01,171", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[61552ba0-3ff5-4832-a9a6-2ae24a7aadd0] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:25:01,254", "level": "INFO", "logger": "app.api.routes", "message": "[61552ba0-3ff5-4832-a9a6-2ae24a7aadd0] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 18:25:18,450", "level": "INFO", "logger": "app.api.routes", "message": "[f953816c-e4c0-456e-9ed6-20896efb1c2b] 收到生成请求: prompt='春天、夜晚、风琴'"}
+{"time": "2026-07-16 18:25:18,450", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[f953816c-e4c0-456e-9ed6-20896efb1c2b] 开始处理: 春天、夜晚、风琴"}
+{"time": "2026-07-16 18:25:18,450", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[f953816c-e4c0-456e-9ed6-20896efb1c2b] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:25:18,568", "level": "INFO", "logger": "app.api.routes", "message": "[f953816c-e4c0-456e-9ed6-20896efb1c2b] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:26:56,915", "level": "INFO", "logger": "app.api.routes", "message": "[2d17f237-88f0-46b7-b162-9644a51f7143] 收到生成请求: prompt='厚、摇滚'"}
+{"time": "2026-07-16 18:26:56,915", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[2d17f237-88f0-46b7-b162-9644a51f7143] 开始处理: 厚、摇滚"}
+{"time": "2026-07-16 18:26:56,916", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[2d17f237-88f0-46b7-b162-9644a51f7143] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:26:56,982", "level": "INFO", "logger": "app.api.routes", "message": "[2d17f237-88f0-46b7-b162-9644a51f7143] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 18:27:04,930", "level": "INFO", "logger": "app.api.routes", "message": "[4a2dc74d-8f8d-4444-9980-40e23252b091] 收到生成请求: prompt='厚、人声'"}
+{"time": "2026-07-16 18:27:04,930", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[4a2dc74d-8f8d-4444-9980-40e23252b091] 开始处理: 厚、人声"}
+{"time": "2026-07-16 18:27:04,930", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[4a2dc74d-8f8d-4444-9980-40e23252b091] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:27:05,050", "level": "INFO", "logger": "app.api.routes", "message": "[4a2dc74d-8f8d-4444-9980-40e23252b091] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:27:20,514", "level": "INFO", "logger": "app.api.routes", "message": "[19ea7f22-67e9-4d0a-b42e-3ad3ea6c8df7] 收到生成请求: prompt='人声、尖锐'"}
+{"time": "2026-07-16 18:27:20,514", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[19ea7f22-67e9-4d0a-b42e-3ad3ea6c8df7] 开始处理: 人声、尖锐"}
+{"time": "2026-07-16 18:27:20,515", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[19ea7f22-67e9-4d0a-b42e-3ad3ea6c8df7] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:27:20,646", "level": "INFO", "logger": "app.api.routes", "message": "[19ea7f22-67e9-4d0a-b42e-3ad3ea6c8df7] 生成完成，耗时 0.13s"}
+{"time": "2026-07-16 18:27:31,059", "level": "INFO", "logger": "app.api.routes", "message": "[2a898447-7bc8-45b0-bb7c-649cdb278e31] 收到生成请求: prompt='人声、软'"}
+{"time": "2026-07-16 18:27:31,059", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[2a898447-7bc8-45b0-bb7c-649cdb278e31] 开始处理: 人声、软"}
+{"time": "2026-07-16 18:27:31,060", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[2a898447-7bc8-45b0-bb7c-649cdb278e31] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:27:31,169", "level": "INFO", "logger": "app.api.routes", "message": "[2a898447-7bc8-45b0-bb7c-649cdb278e31] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 18:27:48,909", "level": "INFO", "logger": "app.api.routes", "message": "[8aca7087-7825-4662-a317-c08e7c078229] 收到生成请求: prompt='人声、柔和'"}
+{"time": "2026-07-16 18:27:48,909", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[8aca7087-7825-4662-a317-c08e7c078229] 开始处理: 人声、柔和"}
+{"time": "2026-07-16 18:27:48,909", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[8aca7087-7825-4662-a317-c08e7c078229] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:27:49,032", "level": "INFO", "logger": "app.api.routes", "message": "[8aca7087-7825-4662-a317-c08e7c078229] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:28:00,353", "level": "INFO", "logger": "app.api.routes", "message": "[0e864b5b-31e9-42ad-885b-66e5591b9eb9] 收到生成请求: prompt='人声、圆润'"}
+{"time": "2026-07-16 18:28:00,353", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[0e864b5b-31e9-42ad-885b-66e5591b9eb9] 开始处理: 人声、圆润"}
+{"time": "2026-07-16 18:28:00,353", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[0e864b5b-31e9-42ad-885b-66e5591b9eb9] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:28:00,467", "level": "INFO", "logger": "app.api.routes", "message": "[0e864b5b-31e9-42ad-885b-66e5591b9eb9] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 18:28:13,722", "level": "INFO", "logger": "app.api.routes", "message": "[e284f1c6-3edc-420c-952f-48a0f3ea3189] 收到生成请求: prompt='人声、钢琴'"}
+{"time": "2026-07-16 18:28:13,722", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[e284f1c6-3edc-420c-952f-48a0f3ea3189] 开始处理: 人声、钢琴"}
+{"time": "2026-07-16 18:28:13,722", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[e284f1c6-3edc-420c-952f-48a0f3ea3189] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:28:13,842", "level": "INFO", "logger": "app.api.routes", "message": "[e284f1c6-3edc-420c-952f-48a0f3ea3189] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:28:31,369", "level": "INFO", "logger": "app.api.routes", "message": "[321a8751-53f8-4340-a2d7-8c8e680f7499] 收到生成请求: prompt='钢琴、恐怖'"}
+{"time": "2026-07-16 18:28:31,369", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[321a8751-53f8-4340-a2d7-8c8e680f7499] 开始处理: 钢琴、恐怖"}
+{"time": "2026-07-16 18:28:31,369", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[321a8751-53f8-4340-a2d7-8c8e680f7499] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:28:31,499", "level": "INFO", "logger": "app.api.routes", "message": "[321a8751-53f8-4340-a2d7-8c8e680f7499] 生成完成，耗时 0.13s"}
+{"time": "2026-07-16 18:28:39,545", "level": "INFO", "logger": "app.api.routes", "message": "[b4c33547-de52-4900-92e9-7d4670659584] 收到生成请求: prompt='钢琴'"}
+{"time": "2026-07-16 18:28:39,545", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[b4c33547-de52-4900-92e9-7d4670659584] 开始处理: 钢琴"}
+{"time": "2026-07-16 18:28:39,546", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[b4c33547-de52-4900-92e9-7d4670659584] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:28:39,615", "level": "INFO", "logger": "app.api.routes", "message": "[b4c33547-de52-4900-92e9-7d4670659584] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 18:28:51,318", "level": "INFO", "logger": "app.api.routes", "message": "[60cb0f9f-8995-4c6b-b459-1d578bb6895b] 收到生成请求: prompt='钢琴、空间感'"}
+{"time": "2026-07-16 18:28:51,318", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[60cb0f9f-8995-4c6b-b459-1d578bb6895b] 开始处理: 钢琴、空间感"}
+{"time": "2026-07-16 18:28:51,319", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[60cb0f9f-8995-4c6b-b459-1d578bb6895b] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:28:51,396", "level": "INFO", "logger": "app.api.routes", "message": "[60cb0f9f-8995-4c6b-b459-1d578bb6895b] 生成完成，耗时 0.08s"}
+{"time": "2026-07-16 18:29:04,496", "level": "INFO", "logger": "app.api.routes", "message": "[9543bdc1-75ae-4362-bdd4-b67e1df20ed2] 收到生成请求: prompt='钢琴、嘻哈'"}
+{"time": "2026-07-16 18:29:04,497", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[9543bdc1-75ae-4362-bdd4-b67e1df20ed2] 开始处理: 钢琴、嘻哈"}
+{"time": "2026-07-16 18:29:04,497", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[9543bdc1-75ae-4362-bdd4-b67e1df20ed2] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:29:04,568", "level": "INFO", "logger": "app.api.routes", "message": "[9543bdc1-75ae-4362-bdd4-b67e1df20ed2] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 18:29:13,394", "level": "INFO", "logger": "app.api.routes", "message": "[bb7731c2-ec2a-42a2-950e-92656333e343] 收到生成请求: prompt='钢琴、尖锐'"}
+{"time": "2026-07-16 18:29:13,394", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[bb7731c2-ec2a-42a2-950e-92656333e343] 开始处理: 钢琴、尖锐"}
+{"time": "2026-07-16 18:29:13,394", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[bb7731c2-ec2a-42a2-950e-92656333e343] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:29:13,438", "level": "INFO", "logger": "app.api.routes", "message": "[bb7731c2-ec2a-42a2-950e-92656333e343] 生成完成，耗时 0.04s"}
+{"time": "2026-07-16 18:29:21,289", "level": "INFO", "logger": "app.api.routes", "message": "[2219e00a-8ff9-43d2-beae-c44f5a60d3a4] 收到生成请求: prompt='钢琴、狂野'"}
+{"time": "2026-07-16 18:29:21,289", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[2219e00a-8ff9-43d2-beae-c44f5a60d3a4] 开始处理: 钢琴、狂野"}
+{"time": "2026-07-16 18:29:21,290", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[2219e00a-8ff9-43d2-beae-c44f5a60d3a4] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:29:21,410", "level": "INFO", "logger": "app.api.routes", "message": "[2219e00a-8ff9-43d2-beae-c44f5a60d3a4] 生成完成，耗时 0.12s"}
+{"time": "2026-07-16 18:29:28,779", "level": "INFO", "logger": "app.api.routes", "message": "[9206d7f6-6023-45a5-a835-d33fbdb8cfd1] 收到生成请求: prompt='钢琴、硬'"}
+{"time": "2026-07-16 18:29:28,779", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[9206d7f6-6023-45a5-a835-d33fbdb8cfd1] 开始处理: 钢琴、硬"}
+{"time": "2026-07-16 18:29:28,779", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[9206d7f6-6023-45a5-a835-d33fbdb8cfd1] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:29:28,849", "level": "INFO", "logger": "app.api.routes", "message": "[9206d7f6-6023-45a5-a835-d33fbdb8cfd1] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 18:29:36,746", "level": "INFO", "logger": "app.api.routes", "message": "[499375a7-5fa7-4ec7-8c51-3f2b44c3b58a] 收到生成请求: prompt='钢琴、深沉'"}
+{"time": "2026-07-16 18:29:36,746", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[499375a7-5fa7-4ec7-8c51-3f2b44c3b58a] 开始处理: 钢琴、深沉"}
+{"time": "2026-07-16 18:29:36,747", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[499375a7-5fa7-4ec7-8c51-3f2b44c3b58a] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:29:36,831", "level": "INFO", "logger": "app.api.routes", "message": "[499375a7-5fa7-4ec7-8c51-3f2b44c3b58a] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:29:45,226", "level": "INFO", "logger": "app.api.routes", "message": "[29ad0edb-aa52-44bb-a673-3ef3e7b05cfe] 收到生成请求: prompt='钢琴、诡异'"}
+{"time": "2026-07-16 18:29:45,227", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[29ad0edb-aa52-44bb-a673-3ef3e7b05cfe] 开始处理: 钢琴、诡异"}
+{"time": "2026-07-16 18:29:45,227", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[29ad0edb-aa52-44bb-a673-3ef3e7b05cfe] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:29:45,363", "level": "INFO", "logger": "app.api.routes", "message": "[29ad0edb-aa52-44bb-a673-3ef3e7b05cfe] 生成完成，耗时 0.14s"}
+{"time": "2026-07-16 18:29:52,531", "level": "INFO", "logger": "app.api.routes", "message": "[1e137ece-b103-44e2-8a8b-b80615b6990d] 收到生成请求: prompt='钢琴、水晶'"}
+{"time": "2026-07-16 18:29:52,531", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[1e137ece-b103-44e2-8a8b-b80615b6990d] 开始处理: 钢琴、水晶"}
+{"time": "2026-07-16 18:29:52,531", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[1e137ece-b103-44e2-8a8b-b80615b6990d] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:29:52,645", "level": "INFO", "logger": "app.api.routes", "message": "[1e137ece-b103-44e2-8a8b-b80615b6990d] 生成完成，耗时 0.11s"}
+{"time": "2026-07-16 18:30:02,361", "level": "INFO", "logger": "app.api.routes", "message": "[bbd0e630-6376-4043-b06d-86951f140a3f] 收到生成请求: prompt='钢琴、失真'"}
+{"time": "2026-07-16 18:30:02,361", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[bbd0e630-6376-4043-b06d-86951f140a3f] 开始处理: 钢琴、失真"}
+{"time": "2026-07-16 18:30:02,362", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[bbd0e630-6376-4043-b06d-86951f140a3f] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:30:02,427", "level": "INFO", "logger": "app.api.routes", "message": "[bbd0e630-6376-4043-b06d-86951f140a3f] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 18:30:10,070", "level": "INFO", "logger": "app.api.routes", "message": "[6a2e771c-6ffe-4de8-afb9-f556e5dcf17e] 收到生成请求: prompt='钢琴、现代'"}
+{"time": "2026-07-16 18:30:10,071", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[6a2e771c-6ffe-4de8-afb9-f556e5dcf17e] 开始处理: 钢琴、现代"}
+{"time": "2026-07-16 18:30:10,071", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[6a2e771c-6ffe-4de8-afb9-f556e5dcf17e] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:30:10,142", "level": "INFO", "logger": "app.api.routes", "message": "[6a2e771c-6ffe-4de8-afb9-f556e5dcf17e] 生成完成，耗时 0.07s"}
+{"time": "2026-07-16 18:30:25,314", "level": "INFO", "logger": "app.api.routes", "message": "[646fc943-b4b2-45c2-a9e9-dd818b267525] 收到生成请求: prompt='钢琴、快'"}
+{"time": "2026-07-16 18:30:25,314", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[646fc943-b4b2-45c2-a9e9-dd818b267525] 开始处理: 钢琴、快"}
+{"time": "2026-07-16 18:30:25,314", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[646fc943-b4b2-45c2-a9e9-dd818b267525] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:30:25,403", "level": "INFO", "logger": "app.api.routes", "message": "[646fc943-b4b2-45c2-a9e9-dd818b267525] 生成完成，耗时 0.09s"}
+{"time": "2026-07-16 18:30:49,140", "level": "INFO", "logger": "app.api.routes", "message": "[49f87a35-826a-4197-93ef-9524d1d41aa5] 收到生成请求: prompt='自然 沙漠'"}
+{"time": "2026-07-16 18:30:49,140", "level": "INFO", "logger": "app.agent.synth_agent", "message": "[49f87a35-826a-4197-93ef-9524d1d41aa5] 开始处理: 自然 沙漠"}
+{"time": "2026-07-16 18:30:49,141", "level": "WARNING", "logger": "app.agent.synth_agent", "message": "[49f87a35-826a-4197-93ef-9524d1d41aa5] LLM 调用失败，降级至内置规则: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."}
+{"time": "2026-07-16 18:30:49,250", "level": "INFO", "logger": "app.api.routes", "message": "[49f87a35-826a-4197-93ef-9524d1d41aa5] 生成完成，耗时 0.11s"}
